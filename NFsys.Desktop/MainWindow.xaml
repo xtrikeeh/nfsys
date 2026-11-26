@@ -1,0 +1,123 @@
+﻿<Window x:Class="NFsys.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:NFsys.Desktop"
+        mc:Ignorable="d"
+        Title="NFsys" Height="600" Width="500" WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="50"/>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="50"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+
+            <Grid Grid.Row="0">
+                <TextBlock VerticalAlignment="Center" 
+                           HorizontalAlignment="Center"
+                           FontSize="60"
+                           FontWeight="Bold"
+                           Foreground="#2a423f">NFsys.</TextBlock>
+            </Grid>
+
+            <Grid Grid.Row="1">
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+
+                <Grid Grid.Row="0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="18"/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0">
+                        <TextBlock Text="Mês (MM)" Margin="8, 0" Foreground="#2a423f" FontSize="14"/>
+                    </Grid>
+                    <Grid Grid.Row="1" Margin="0, 0, 0, 4">
+                        <Border BorderThickness="0.75" CornerRadius="10" BorderBrush="#2a423f">
+                            <TextBox x:Name="TxtMes" Height="30" MaxLength="2"
+                                    VerticalContentAlignment="Center" Padding="14,0" 
+                                    BorderThickness="0"
+                                    Background="Transparent"
+                                    FontSize="16"
+                                    Foreground="#2a423f"/>
+                        </Border>
+                    </Grid>
+                </Grid>
+
+                <Grid Grid.Row="1">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="18"/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0">
+                        <TextBlock Text="Ano (AAAA)" Margin="8, 0" Foreground="#2a423f" FontSize="14"/>
+                    </Grid>
+                    <Grid Grid.Row="1" Margin="0, 0, 0, 4">
+                        <Border BorderThickness="0.75" CornerRadius="10" BorderBrush="#2a423f">
+                            <TextBox x:Name="TxtAno" Height="30" MaxLength="4"
+                                VerticalContentAlignment="Center" Padding="14,0" 
+                                BorderThickness="0"
+                                Background="Transparent"
+                                FontSize="16"
+                                Foreground="#2a423f"/>
+                        </Border>
+                    </Grid>
+                </Grid>
+
+                <Grid Grid.Row="2">
+                    <Border BorderThickness="0" CornerRadius="4" BorderBrush="#2a423f" Margin="0, 10">
+                        <Border.Background>
+                            <LinearGradientBrush EndPoint="0.75,0" StartPoint="0,0">
+                                <GradientStop Color="#FF8FFF00" Offset="1"/>
+                                <GradientStop Color="White"/>
+                                <GradientStop Color="#FF00DBB4" Offset="0"/>
+                            </LinearGradientBrush>
+                        </Border.Background>
+                    </Border>
+                    <Button x:Name="BtnProcessar" Content="Processar" Height="45"
+                            Foreground="White"
+                            FontWeight="Bold"
+                            FontSize="16"
+                            Cursor="Hand"
+                            BorderThickness="0"
+                            VerticalAlignment="Center"
+                            Background="Transparent"
+                            Click="BtnProcessar_Click">
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border Background="Transparent">
+                                    <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Button.Template>
+                    </Button>
+                </Grid>
+            </Grid>
+
+            <Grid Grid.Row="2">
+                <TextBlock Text="Abrir Resultados" 
+                           VerticalAlignment="Bottom"
+                           HorizontalAlignment="Center"
+                           Foreground="#2a423f"
+                           TextDecorations="Underline"
+                           Padding="0, 12"
+                           Cursor="Hand"
+                           FontSize="18"
+                           MouseLeftButtonDown="TxtLink_MouseLeftButtonDown"></TextBlock>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>

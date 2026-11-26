@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NFsys.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d4a53a209e45f4753ea379510f024979d214b67f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c1d2d361035503029733c98cd02e8fb1e2d75cf3")]
 [assembly: System.Reflection.AssemblyProductAttribute("NFsys.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NFsys.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
